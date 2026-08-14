@@ -1,0 +1,8 @@
+Field,Table,Meaning
+Salesforce_Account_ID,salesforce_accounts,Technical Salesforce record identifier
+Account_Number,salesforce_accounts,Business identifier used for cross-system matching
+SAP_Customer_ID,sap_customers,SAP technical customer identifier
+External_Reference,sap_customers,SAP field mapped from Salesforce Account Number
+Status,integration_log,Outcome of integration message
+Error_Code,integration_log,Categorised integration exception
+SAP_Customer_ID,sap_sales_orders,Customer reference used by SAP sales orders

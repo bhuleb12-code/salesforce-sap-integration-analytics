@@ -1,0 +1,101 @@
+Salesforce_Account_ID,Account_Number,Account_Name,Country,Industry,Phone,Annual_Revenue,Account_Status,Created_Date
+SF-0001,AIS-1001,Ubuntu Industrial Equipment,South Africa,Manufacturing,+27 11 555 1000,26866483,Inactive,2026-05-20
+SF-0002,AIS-1002,Kalahari Mining Supplies,Kenya,Mining,+254 20 555 1001,165370022,Active,2026-03-20
+SF-0003,AIS-1003,East Africa Logistics,Egypt,Transport,+254 20 555 1002,111088732,Active,2026-06-04
+SF-0004,AIS-1004,Nile Engineering,Nigeria,Engineering,+254 20 555 1003,26056681,Active,2026-05-06
+SF-0005,AIS-1005,Cape Manufacturing,Ghana,Energy,+254 20 555 1004,54360036,Active,2026-01-17
+SF-0006,AIS-1006,Savanna Energy Solutions,South Africa,Manufacturing,+27 11 555 1005,133987349,Active,2026-06-25
+SF-0007,AIS-1007,Johannesburg Industrial Systems,Kenya,Mining,+254 20 555 1006,185259330,Active,2026-05-18
+SF-0008,AIS-1008,Limpopo Mining Services,Egypt,Transport,+254 20 555 1007,180781932,Active,2026-05-22
+SF-0009,AIS-1009,Victoria Engineering Group,Nigeria,Engineering,+254 20 555 1008,130740510,Active,2026-01-24
+SF-0010,AIS-1010,Great Lakes Distribution,Ghana,Energy,+254 20 555 1009,210738316,Inactive,2026-03-23
+SF-0011,,Ubuntu Industrial Equipment,South Africa,Manufacturing,+27 11 555 1010,127586219,Active,2026-03-08
+SF-0012,AIS-1012,Kalahari Mining Supplies,Kenya,Mining,+254 20 555 1011,49724660,Active,2026-06-16
+SF-0013,AIS-1013,East Africa Logistics,Egypt,Transport,+254 20 555 1012,196484026,Active,2026-04-26
+SF-0014,AIS-1014,Nile Engineering,Nigeria,Engineering,+254 20 555 1013,103591519,Active,2026-05-29
+SF-0015,AIS-1015,Cape Manufacturing,Ghana,Energy,+254 20 555 1014,138630134,Active,2026-03-21
+SF-0016,AIS-1016,Savanna Energy Solutions,South Africa,Manufacturing,+27 11 555 1015,115362590,Active,2026-02-10
+SF-0017,AIS-1017,Johannesburg Industrial Systems,Kenya,Mining,+254 20 555 1016,27573298,Active,2026-04-10
+SF-0018,AIS-1018,Limpopo Mining Services,Egypt,Transport,+254 20 555 1017,222533011,Active,2026-01-12
+SF-0019,AIS-1019,Victoria Engineering Group,Nigeria,Engineering,+254 20 555 1018,207769637,Inactive,2026-02-19
+SF-0020,AIS-1020,Great Lakes Distribution,Ghana,Energy,+254 20 555 1019,159757777,Active,2026-01-30
+SF-0021,AIS-1022,Ubuntu Industrial Equipment,South Africa,Manufacturing,+27 11 555 1020,190731496,Active,2026-05-07
+SF-0022,AIS-1022,Kalahari Mining Supplies,Kenya,Mining,+254 20 555 1021,91858862,Active,2026-01-13
+SF-0023,AIS-1023,East Africa Logistics,Egypt,Transport,+254 20 555 1022,242821015,Active,2026-03-22
+SF-0024,AIS-1024,Nile Engineering,Nigeria,Engineering,+254 20 555 1023,223814674,Active,2026-05-03
+SF-0025,AIS-1025,Cape Manufacturing,Ghana,Energy,+254 20 555 1024,195703956,Active,2026-05-17
+SF-0026,AIS-1026,Savanna Energy Solutions,South Africa,Manufacturing,+27 11 555 1025,52686483,Active,2026-03-07
+SF-0027,AIS-1027,Johannesburg Industrial Systems,Kenya,Mining,+254 20 555 1026,119346645,Active,2026-03-31
+SF-0028,AIS-1028,Limpopo Mining Services,Egypt,Transport,+254 20 555 1027,15731922,Inactive,2026-04-09
+SF-0029,AIS-1029,Victoria Engineering Group,Nigeria,Engineering,+254 20 555 1028,42800925,Active,2026-05-14
+SF-0030,AIS-1030,Great Lakes Distribution,Ghana,Energy,+254 20 555 1029,172346993,Active,2026-06-16
+SF-0031,AIS-1031,Ubuntu Industrial Equipment,South Africa,Manufacturing,+27 11 555 1030,187466728,Active,2026-03-07
+SF-0032,AIS-1032,Kalahari Mining Supplies,Kenya,Mining,+254 20 555 1031,242039884,Active,2026-03-15
+SF-0033,AIS-1033,East Africa Logistics,Egypt,Transport,+254 20 555 1032,84827212,Active,2026-06-12
+SF-0034,AIS-1034,Nile Engineering,Nigeria,Engineering,+254 20 555 1033,95762627,Active,2026-01-14
+SF-0035,AIS-1035,Cape Manufacturing,Ghana,Energy,+254 20 555 1034,120041173,Active,2026-05-24
+SF-0036,AIS-1036,Savanna Energy Solutions,South Africa,Manufacturing,+27 11 555 1035,51420482,Active,2026-03-25
+SF-0037,AIS-1037,Johannesburg Industrial Systems,Kenya,Mining,+254 20 555 1036,36830768,Inactive,2026-05-04
+SF-0038,AIS-1038,Limpopo Mining Services,Egypt,Transport,+254 20 555 1037,121547706,Active,2026-03-01
+SF-0039,AIS-1039,Victoria Engineering Group,Nigeria,Engineering,+254 20 555 1038,60592790,Active,2026-04-12
+SF-0040,AIS-1040,Great Lakes Distribution,Ghana,Energy,+254 20 555 1039,169104428,Active,2026-06-19
+SF-0041,AIS-1041,Ubuntu Industrial Equipment,South Africa,Manufacturing,+27 11 555 1040,112102220,Active,2026-01-29
+SF-0042,AIS-1042,Kalahari Mining Supplies,Kenya,Mining,+254 20 555 1041,159292253,Active,2026-05-07
+SF-0043,AIS-1043,East Africa Logistics,Egypt,Transport,+254 20 555 1042,28820525,Active,2026-02-26
+SF-0044,AIS-1044,Nile Engineering,Nigeria,Engineering,+254 20 555 1043,193121759,Active,2026-05-30
+SF-0045,AIS-1045,Cape Manufacturing,Ghana,Energy,+254 20 555 1044,111628083,Active,2026-05-25
+SF-0046,AIS-1046,Savanna Energy Solutions,South Africa,Manufacturing,+27 11 555 1045,211214507,Inactive,2026-03-11
+SF-0047,AIS-1047,Johannesburg Industrial Systems,Kenya,Mining,+254 20 555 1046,225031468,Active,2026-02-21
+SF-0048,AIS-1048,Limpopo Mining Services,Egypt,Transport,+254 20 555 1047,63691657,Active,2026-05-03
+SF-0049,AIS-1049,Victoria Engineering Group,Nigeria,Engineering,+254 20 555 1048,161006647,Active,2026-01-26
+SF-0050,AIS-1050,Great Lakes Distribution,Ghana,Energy,+254 20 555 1049,209020502,Active,2026-02-05
+SF-0051,AIS-1051,Ubuntu Industrial Equipment,South Africa,Manufacturing,+27 11 555 1050,202200282,Active,2026-01-02
+SF-0052,AIS-1052,Kalahari Mining Supplies,Kenya,Mining,+254 20 555 1051,200226433,Active,2026-05-22
+SF-0053,AIS-1053,East Africa Logistics,Egypt,Transport,+254 20 555 1052,196189258,Active,2026-04-30
+SF-0054,AIS-1054,Nile Engineering,Nigeria,Engineering,+254 20 555 1053,120533950,Active,2026-05-07
+SF-0055,AIS-1055,Cape Manufacturing,Ghana,Energy,+254 20 555 1054,72894798,Inactive,2026-05-21
+SF-0056,AIS-1056,Savanna Energy Solutions,South Africa,Manufacturing,+27 11 555 1055,141133505,Active,2026-03-24
+SF-0057,AIS-1057,Johannesburg Industrial Systems,Kenya,Mining,+254 20 555 1056,128873531,Active,2026-04-13
+SF-0058,AIS-1058,Limpopo Mining Services,Egypt,Transport,+254 20 555 1057,14129266,Active,2026-01-26
+SF-0059,AIS-1059,Victoria Engineering Group,Nigeria,Engineering,+254 20 555 1058,65142885,Active,2026-01-21
+SF-0060,AIS-1060,Great Lakes Distribution,Ghana,Energy,+254 20 555 1059,112705325,Active,2026-05-01
+SF-0061,AIS-1061,Ubuntu Industrial Equipment,South Africa,Manufacturing,+27 11 555 1060,165335070,Active,2026-03-26
+SF-0062,AIS-1062,Kalahari Mining Supplies,Kenya,Mining,+254 20 555 1061,214494601,Active,2026-04-12
+SF-0063,AIS-1063,East Africa Logistics,Egypt,Transport,+254 20 555 1062,24403363,Active,2026-05-18
+SF-0064,AIS-1064,Nile Engineering,Nigeria,Engineering,+254 20 555 1063,145777152,Inactive,2026-04-25
+SF-0065,AIS-1065,Cape Manufacturing,Ghana,Energy,+254 20 555 1064,143516464,Active,2026-04-10
+SF-0066,AIS-1066,Savanna Energy Solutions,South Africa,Manufacturing,+27 11 555 1065,27188774,Active,2026-04-11
+SF-0067,AIS-1067,Johannesburg Industrial Systems,Kenya,Mining,+254 20 555 1066,199753590,Active,2026-02-24
+SF-0068,AIS-1068,Limpopo Mining Services,Egypt,Transport,+254 20 555 1067,152695369,Active,2026-01-06
+SF-0069,AIS-1069,Victoria Engineering Group,Nigeria,Engineering,+254 20 555 1068,90137304,Active,2026-03-20
+SF-0070,AIS-1070,Great Lakes Distribution,Ghana,Energy,+254 20 555 1069,245770906,Active,2026-02-08
+SF-0071,AIS-1071,Ubuntu Industrial Equipment,South Africa,Manufacturing,+27 11 555 1070,72754341,Active,2026-03-15
+SF-0072,AIS-1072,Kalahari Mining Supplies,Kenya,Mining,+254 20 555 1071,248203076,Active,2026-06-03
+SF-0073,AIS-1073,East Africa Logistics,Egypt,Transport,+254 20 555 1072,13499776,Inactive,2026-02-12
+SF-0074,AIS-1074,Nile Engineering,Nigeria,Engineering,+254 20 555 1073,206310240,Active,2026-01-11
+SF-0075,AIS-1075,Cape Manufacturing,Ghana,Energy,+254 20 555 1074,214639359,Active,2026-02-20
+SF-0076,AIS-1076,Savanna Energy Solutions,South Africa,Manufacturing,+27 11 555 1075,229824772,Active,2026-02-22
+SF-0077,AIS-1077,Johannesburg Industrial Systems,Kenya,Mining,+254 20 555 1076,111407617,Active,2026-04-30
+SF-0078,AIS-1078,Limpopo Mining Services,Egypt,Transport,+254 20 555 1077,35938780,Active,2026-04-11
+SF-0079,AIS-1079,Victoria Engineering Group,Nigeria,Engineering,+254 20 555 1078,128728796,Active,2026-05-22
+SF-0080,AIS-1080,Great Lakes Distribution,Ghana,Energy,+254 20 555 1079,249046192,Active,2026-04-30
+SF-0081,AIS-1081,Ubuntu Industrial Equipment,South Africa,Manufacturing,+27 11 555 1080,105250678,Active,2026-03-15
+SF-0082,AIS-1082,Kalahari Mining Supplies,Kenya,Mining,+254 20 555 1081,107399892,Inactive,2026-05-27
+SF-0083,AIS-1083,East Africa Logistics,Egypt,Transport,+254 20 555 1082,83697854,Active,2026-01-31
+SF-0084,AIS-1084,Nile Engineering,Nigeria,Engineering,+254 20 555 1083,86901403,Active,2026-01-05
+SF-0085,AIS-1085,Cape Manufacturing,Ghana,Energy,+254 20 555 1084,31004932,Active,2026-01-17
+SF-0086,AIS-1086,Savanna Energy Solutions,South Africa,Manufacturing,+27 11 555 1085,194030341,Active,2026-05-11
+SF-0087,AIS-1087,Johannesburg Industrial Systems,Kenya,Mining,+254 20 555 1086,175708844,Active,2026-03-25
+SF-0088,AIS-1088,Limpopo Mining Services,Egypt,Transport,+254 20 555 1087,180679335,Active,2026-01-30
+SF-0089,AIS-1089,Victoria Engineering Group,Nigeria,Engineering,+254 20 555 1088,225652311,Active,2026-04-01
+SF-0090,AIS-1090,Great Lakes Distribution,Ghana,Energy,+254 20 555 1089,234822590,Active,2026-01-28
+SF-0091,AIS-1091,Ubuntu Industrial Equipment,South Africa,Manufacturing,+27 11 555 1090,126845868,Inactive,2026-05-06
+SF-0092,AIS-1092,Kalahari Mining Supplies,Kenya,Mining,+254 20 555 1091,126428338,Active,2026-03-22
+SF-0093,AIS-1093,East Africa Logistics,Egypt,Transport,+254 20 555 1092,45722453,Active,2026-03-10
+SF-0094,AIS-1094,Nile Engineering,Nigeria,Engineering,+254 20 555 1093,63497735,Active,2026-02-24
+SF-0095,AIS-1095,Cape Manufacturing,Ghana,Energy,+254 20 555 1094,172506662,Active,2026-04-24
+SF-0096,AIS-1096,Savanna Energy Solutions,South Africa,Manufacturing,+27 11 555 1095,153763125,Active,2026-03-07
+SF-0097,AIS-1097,Johannesburg Industrial Systems,Kenya,Mining,+254 20 555 1096,240124682,Active,2026-01-16
+SF-0098,AIS-1098,Limpopo Mining Services,Egypt,Transport,+254 20 555 1097,88934739,Active,2026-01-22
+SF-0099,AIS-1099,Victoria Engineering Group,Nigeria,Engineering,+254 20 555 1098,88041232,Active,2026-06-23
+SF-0100,AIS-1100,Great Lakes Distribution,Ghana,Energy,+254 20 555 1099,94734566,Inactive,2026-06-13
